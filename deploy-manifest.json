@@ -1,0 +1,18 @@
+{
+  "kind": "arcgis-nova-deployable-app",
+  "version": "0.1",
+  "generatedAt": "2026-11-20T14:28:51.963Z",
+  "title": "Dashboard aardbevingen",
+  "authMode": "oauth",
+  "entry": "index.html",
+  "sourceAppPath": "outputs/apps/2026-11-20T14-28-17-3f346deb-6b80-4b9a-908f-f0aa5779039a/index.html",
+  "files": {
+    "app": "app.json",
+    "map": "map.json",
+    "runtime": "app.js",
+    "auth": "standalone-auth.js"
+  },
+  "portalUrl": "https://esrinederland.maps.arcgis.com",
+  "appId": "zX2ntnpPbQyXahav",
+  "deploymentUrl": "https://ernstee.github.io/dashboard-aardbevingen/"
+}

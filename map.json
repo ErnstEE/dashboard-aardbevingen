@@ -1,0 +1,448 @@
+{
+  "operationalLayers": [
+    {
+      "id": "1a1d4f9bec8-layer-1",
+      "layerDefinition": {
+        "spatialReference": {
+          "wkid": 4326
+        },
+        "fields": [
+          {
+            "alias": "event_id",
+            "editable": true,
+            "name": "event_id",
+            "nullable": true,
+            "type": "esriFieldTypeString"
+          },
+          {
+            "alias": "event_time",
+            "editable": true,
+            "name": "event_time",
+            "nullable": true,
+            "type": "esriFieldTypeDate"
+          },
+          {
+            "alias": "updated_at",
+            "editable": true,
+            "name": "updated_at",
+            "nullable": true,
+            "type": "esriFieldTypeDate"
+          },
+          {
+            "alias": "magnitude",
+            "editable": true,
+            "name": "magnitude",
+            "nullable": true,
+            "type": "esriFieldTypeDouble"
+          },
+          {
+            "alias": "mag_type",
+            "editable": true,
+            "name": "mag_type",
+            "nullable": true,
+            "type": "esriFieldTypeString"
+          },
+          {
+            "alias": "place",
+            "editable": true,
+            "name": "place",
+            "nullable": true,
+            "type": "esriFieldTypeString"
+          },
+          {
+            "alias": "region",
+            "editable": true,
+            "name": "region",
+            "nullable": true,
+            "type": "esriFieldTypeString"
+          },
+          {
+            "alias": "event_type",
+            "editable": true,
+            "name": "event_type",
+            "nullable": true,
+            "type": "esriFieldTypeString"
+          },
+          {
+            "alias": "status",
+            "editable": true,
+            "name": "status",
+            "nullable": true,
+            "type": "esriFieldTypeString"
+          },
+          {
+            "alias": "network",
+            "editable": true,
+            "name": "network",
+            "nullable": true,
+            "type": "esriFieldTypeString"
+          },
+          {
+            "alias": "tsunami",
+            "editable": true,
+            "name": "tsunami",
+            "nullable": true,
+            "type": "esriFieldTypeSmallInteger"
+          },
+          {
+            "alias": "significance",
+            "editable": true,
+            "name": "significance",
+            "nullable": true,
+            "type": "esriFieldTypeInteger"
+          },
+          {
+            "alias": "felt",
+            "editable": true,
+            "name": "felt",
+            "nullable": true,
+            "type": "esriFieldTypeInteger"
+          },
+          {
+            "alias": "cdi",
+            "editable": true,
+            "name": "cdi",
+            "nullable": true,
+            "type": "esriFieldTypeDouble"
+          },
+          {
+            "alias": "mmi",
+            "editable": true,
+            "name": "mmi",
+            "nullable": true,
+            "type": "esriFieldTypeDouble"
+          },
+          {
+            "alias": "alert",
+            "editable": true,
+            "name": "alert",
+            "nullable": true,
+            "type": "esriFieldTypeString"
+          },
+          {
+            "alias": "n_stations",
+            "editable": true,
+            "name": "n_stations",
+            "nullable": true,
+            "type": "esriFieldTypeInteger"
+          },
+          {
+            "alias": "azimuthal_gap",
+            "editable": true,
+            "name": "azimuthal_gap",
+            "nullable": true,
+            "type": "esriFieldTypeDouble"
+          },
+          {
+            "alias": "min_distance_deg",
+            "editable": true,
+            "name": "min_distance_deg",
+            "nullable": true,
+            "type": "esriFieldTypeDouble"
+          },
+          {
+            "alias": "rms",
+            "editable": true,
+            "name": "rms",
+            "nullable": true,
+            "type": "esriFieldTypeDouble"
+          },
+          {
+            "alias": "title",
+            "editable": true,
+            "name": "title",
+            "nullable": true,
+            "type": "esriFieldTypeString"
+          },
+          {
+            "alias": "url",
+            "editable": true,
+            "name": "url",
+            "nullable": true,
+            "type": "esriFieldTypeString"
+          }
+        ],
+        "geometryEncoding": {
+          "type": "wkb",
+          "field": "GEOMETRY"
+        },
+        "geometryType": "esriGeometryPoint",
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "esriSMS",
+              "color": [
+                252,
+                146,
+                31,
+                255
+              ],
+              "angle": 0,
+              "xoffset": 0,
+              "yoffset": 0,
+              "size": 6,
+              "style": "esriSMSCircle",
+              "outline": {
+                "type": "esriSLS",
+                "color": [
+                  153,
+                  153,
+                  153,
+                  255
+                ],
+                "width": 0.75,
+                "style": "esriSLSSolid"
+              }
+            }
+          }
+        },
+        "definitionExpression": "magnitude >= 6 AND magnitude <= 7"
+      },
+      "title": "Aardbevingen_Parquet",
+      "layerType": "ParquetLayer",
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields"
+          },
+          {
+            "type": "attachments",
+            "displayType": "auto"
+          }
+        ],
+        "showAttachments": true,
+        "fieldInfos": [
+          {
+            "fieldName": "__OBJECTID",
+            "isEditable": false,
+            "label": "__OBJECTID",
+            "visible": false
+          },
+          {
+            "fieldName": "alert",
+            "isEditable": true,
+            "label": "alert",
+            "visible": true
+          },
+          {
+            "fieldName": "azimuthal_gap",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "azimuthal_gap",
+            "visible": true
+          },
+          {
+            "fieldName": "cdi",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "cdi",
+            "visible": true
+          },
+          {
+            "fieldName": "event_id",
+            "isEditable": true,
+            "label": "event_id",
+            "visible": true
+          },
+          {
+            "fieldName": "event_time",
+            "isEditable": true,
+            "label": "event_time",
+            "visible": true
+          },
+          {
+            "fieldName": "event_type",
+            "isEditable": true,
+            "label": "event_type",
+            "visible": true
+          },
+          {
+            "fieldName": "felt",
+            "format": {
+              "digitSeparator": true,
+              "places": 0
+            },
+            "isEditable": true,
+            "label": "felt",
+            "visible": true
+          },
+          {
+            "fieldName": "mag_type",
+            "isEditable": true,
+            "label": "mag_type",
+            "visible": true
+          },
+          {
+            "fieldName": "magnitude",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "magnitude",
+            "visible": true
+          },
+          {
+            "fieldName": "min_distance_deg",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "min_distance_deg",
+            "visible": true
+          },
+          {
+            "fieldName": "mmi",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "mmi",
+            "visible": true
+          },
+          {
+            "fieldName": "n_stations",
+            "format": {
+              "digitSeparator": true,
+              "places": 0
+            },
+            "isEditable": true,
+            "label": "n_stations",
+            "visible": true
+          },
+          {
+            "fieldName": "network",
+            "isEditable": true,
+            "label": "network",
+            "visible": true
+          },
+          {
+            "fieldName": "place",
+            "isEditable": true,
+            "label": "place",
+            "visible": true
+          },
+          {
+            "fieldName": "region",
+            "isEditable": true,
+            "label": "region",
+            "visible": true
+          },
+          {
+            "fieldName": "rms",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "rms",
+            "visible": true
+          },
+          {
+            "fieldName": "significance",
+            "format": {
+              "digitSeparator": true,
+              "places": 0
+            },
+            "isEditable": true,
+            "label": "significance",
+            "visible": true
+          },
+          {
+            "fieldName": "status",
+            "isEditable": true,
+            "label": "status",
+            "visible": true
+          },
+          {
+            "fieldName": "title",
+            "isEditable": true,
+            "label": "title",
+            "visible": true
+          },
+          {
+            "fieldName": "tsunami",
+            "format": {
+              "digitSeparator": true,
+              "places": 0
+            },
+            "isEditable": true,
+            "label": "tsunami",
+            "visible": true
+          },
+          {
+            "fieldName": "updated_at",
+            "isEditable": true,
+            "label": "updated_at",
+            "visible": true
+          },
+          {
+            "fieldName": "url",
+            "isEditable": true,
+            "label": "url",
+            "visible": true
+          }
+        ],
+        "title": "Aardbevingen_Parquet: {title}"
+      },
+      "source": {
+        "type": "portal-item",
+        "itemId": "1b4de86886174f448f34ec776ebbf078"
+      }
+    }
+  ],
+  "baseMap": {
+    "baseMapLayers": [
+      {
+        "id": "Ocean_Basemap_2089",
+        "showLegend": false,
+        "opacity": 1,
+        "title": "World Ocean Base",
+        "url": "https://services.arcgisonline.com/arcgis/rest/services/Ocean/World_Ocean_Base/MapServer",
+        "visibility": true,
+        "layerType": "ArcGISTiledMapServiceLayer"
+      },
+      {
+        "id": "VectorTile_8785",
+        "opacity": 1,
+        "title": "World Ocean Reference",
+        "visibility": true,
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/89860a5baf424f3ea0c655115faababe/resources/styles/root.json",
+        "isReference": true
+      }
+    ],
+    "title": "Oceans"
+  },
+  "authoringApp": "ArcGIS API for JavaScript",
+  "authoringAppVersion": "5.1",
+  "spatialReference": {
+    "latestWkid": 3857,
+    "wkid": 102100
+  },
+  "timeZone": "system",
+  "version": "2.37",
+  "initialState": {
+    "viewpoint": {
+      "rotation": 0.09290687096951379,
+      "targetGeometry": {
+        "spatialReference": {
+          "wkid": 102100
+        },
+        "xmin": -9056804.78969868,
+        "ymin": -1654136.2281369688,
+        "xmax": 13074466.631872227,
+        "ymax": 10849738.606861979
+      }
+    }
+  }
+}
